@@ -104,8 +104,10 @@ redirect_from:
 - 审稿期刊包括：
   - *Computational Intelligence*（Wiley）
   - *Physical Communication*（Elsevier）
+  - *Neural Networks* (Elsevier)
 
 <span class='anchor' id='-gzsx'></span>
 
 # 💻 工作实习
 - *2021.06 - 2021.09*, 牛津海南区块链研究院, 海南澄迈
+
