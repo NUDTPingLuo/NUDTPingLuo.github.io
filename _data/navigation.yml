@@ -13,7 +13,26 @@ main:
     url: "#-ryjx"
 
   - title: "学术会议"
-    url: "/#-xshy"
+    url: "#-xshy"
 
   - title: "工作实习"
     url: "#-gzsx"
+
+english:
+  - title: "About Me"
+    url: "#about-me"
+
+  - title: "Education"
+    url: "#-educations"
+
+  - title: "Publications"
+    url: "#-publications"
+
+  - title: "Honors and Awards"
+    url: "#-honors-and-awards"
+
+  - title: "Conferences"
+    url: "#-conferences"
+
+  - title: "Internships"
+    url: "#-internships"

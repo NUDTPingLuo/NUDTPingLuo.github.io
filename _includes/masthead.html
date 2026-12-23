@@ -1,3 +1,16 @@
+{% if page.lang == "en" %}
+  {% assign homepage = "/en/" | relative_url %}
+  {% assign navigation = site.data.navigation.english %}
+  {% assign other_homepage = "/" | relative_url %}
+  {% assign other_language = "中文" %}
+  {% assign language_icon = "/images/cn.svg" %}
+{% else %}
+  {% assign homepage = "/" | relative_url %}
+  {% assign navigation = site.data.navigation.main %}
+  {% assign other_homepage = "/en/" | relative_url %}
+  {% assign other_language = "English" %}
+  {% assign language_icon = "/images/en.svg" %}
+{% endif %}
 <div class="masthead">
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
@@ -5,13 +18,13 @@
         <button><div class="navicon"></div></button>
         <ul class="visible-links">
           <li class="masthead__menu-item masthead__menu-item--lg masthead__menu-home-item">
-            <a href="https://wawamiaomiao.github.io/" target="_self">
-              <img class="svg" src="/images/en.svg" width="20pt"> 
-              English
+            <a href="{{ other_homepage }}" target="_self">
+              <img class="svg" src="{{ language_icon | relative_url }}" width="20pt" alt="">
+              {{ other_language }}
             </a>
           </li>
-          {% for link in site.data.navigation.main %}
-            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}">{{ link.title }}</a></li>
+          {% for link in navigation %}
+            <li class="masthead__menu-item"><a href="{{ homepage }}{{ link.url }}" target="_self">{{ link.title }}</a></li>
           {% endfor %}
         </ul>
         <ul class="hidden-links hidden"></ul>

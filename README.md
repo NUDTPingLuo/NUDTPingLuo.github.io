@@ -1,8 +1,8 @@
 # 罗平的学术主页
 
-[中文主页](https://nudtpingluo.github.io/) · [English homepage](https://wawamiaomiao.github.io/) · [English README](docs/README-en.md)
+[中文主页](https://nudtpingluo.github.io/) · [English homepage](https://nudtpingluo.github.io/en/) · [English README](docs/README-en.md)
 
-本仓库维护罗平的中文学术主页，收录研究方向、论文、专利及学术活动。英文主页由[独立仓库](https://github.com/wawamiaomiao/wawamiaomiao.github.io)维护。
+本仓库维护罗平的中英文个人学术主页，收录研究方向、论文、专利及学术活动。两种语言共用站点模板和论文资源。
 
 ## 预印本
 
@@ -23,6 +23,6 @@ bundle install
 bundle exec jekyll serve --livereload
 ```
 
-在浏览器中打开 [本地预览](http://localhost:4000/)。主页正文位于 [`_pages/about.md`](_pages/about.md)，站点配置位于 [`_config.yml`](_config.yml)。
+在浏览器中打开 [本地预览](http://localhost:4000/)。中文正文位于 [`_pages/about.md`](_pages/about.md)，英文正文位于 [`_pages/about-en.md`](_pages/about-en.md)。综述条目由两页共用的 [`_includes/federated-pde-survey.html`](_includes/federated-pde-survey.html) 维护。站点配置位于 [`_config.yml`](_config.yml)。
 
 站点使用 GitHub Pages 部署，基于 RayeRen 的 [AcadHomepage](https://github.com/RayeRen/acad-homepage.github.io) 模板。

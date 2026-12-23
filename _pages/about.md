@@ -1,5 +1,6 @@
 ---
 permalink: /
+lang: zh-CN
 title: ""
 excerpt: ""
 author_profile: true
@@ -50,7 +51,7 @@ redirect_from:
 ### 英文
 ---
 
-- `Ping Luo`, Jiahuan Wang, Ziqing Wen, Dongsheng Li, and Tao Sun. **Federated Learning Methods for Partial Differential Equations: A Survey of Sharing and Generalization** *作者预印本 v1，2026-12-23*  [[论文页面]]({{ "/papers/federated-pde-survey/" | relative_url }}) [[PDF]]({{ "/files/federated-pde-survey-v1.pdf" | relative_url }})
+{% include federated-pde-survey.html %}
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAFL JSAC2022</div><img src='images/AAFL.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">

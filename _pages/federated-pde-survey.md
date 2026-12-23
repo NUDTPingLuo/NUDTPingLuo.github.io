@@ -1,9 +1,12 @@
 ---
 permalink: /papers/federated-pde-survey/
+lang: en
 title: "Federated Learning Methods for Partial Differential Equations: A Survey of Sharing and Generalization"
 excerpt: "Author preprint on federated learning for partial differential equations."
 author_profile: true
 ---
+
+# {{ page.title }}
 
 Ping Luo, Jiahuan Wang, Ziqing Wen, Dongsheng Li, and Tao Sun
 

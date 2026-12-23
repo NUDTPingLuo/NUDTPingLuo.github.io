@@ -1,8 +1,8 @@
 # Ping Luo's academic homepage
 
-[English homepage](https://wawamiaomiao.github.io/) · [中文主页](https://nudtpingluo.github.io/) · [中文 README](../README.md)
+[English homepage](https://nudtpingluo.github.io/en/) · [中文主页](https://nudtpingluo.github.io/) · [中文 README](../README.md)
 
-This repository hosts the Chinese academic homepage of Ping Luo. The English homepage is maintained in a [separate repository](https://github.com/wawamiaomiao/wawamiaomiao.github.io).
+This repository hosts both language versions of Ping Luo’s academic homepage. The pages share the same site layout and publication files.
 
 ## Preprint
 
@@ -16,6 +16,6 @@ This repository hosts the paper page and PDF linked from both homepages.
 
 ## Local preview
 
-Install Ruby and Bundler, then run `bundle install` and `bundle exec jekyll serve --livereload` from the repository root. Open the [local preview](http://localhost:4000/). The main page is [`_pages/about.md`](../_pages/about.md).
+Install Ruby and Bundler, then run `bundle install` and `bundle exec jekyll serve --livereload` from the repository root. Open the [local preview](http://localhost:4000/). Edit [`_pages/about.md`](../_pages/about.md) for the Chinese homepage and [`_pages/about-en.md`](../_pages/about-en.md) for the English homepage. Both pages include the [same survey entry](../_includes/federated-pde-survey.html).
 
 The site is deployed through GitHub Pages and uses RayeRen's [AcadHomepage](https://github.com/RayeRen/acad-homepage.github.io) theme.

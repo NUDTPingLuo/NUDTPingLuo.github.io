@@ -3,7 +3,7 @@ layout: compress
 ---
 
 <!doctype html>
-<html lang="en" class="no-js">
+<html lang="{{ page.lang | default: 'zh-CN' }}" class="no-js">
   <head>
     {% include head.html %}
     {% include head/custom.html %}
@@ -32,10 +32,14 @@ layout: compress
 <div class="footer_site">
 <hr/>
 <div class="footer_copyright">
-  © 2025 国科大 · 罗平 | 基于&nbsp
+  {% if page.lang == "en" %}
+  © 2025 NUDT · Ping Luo · Theme by
+  {% else %}
+  © 2025 国科大 · 罗平 · 主页模板
+  {% endif %}
   <a class="page_a"  href="https://github.com/RayeRen/acad-homepage.github.io">
   RayeRen
-  </a>&nbsp模板
+  </a>
 </div>
 </div>
   </body>
