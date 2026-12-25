@@ -8,9 +8,9 @@ This repository hosts both language versions of Ping Luo’s academic homepage. 
 
 **Federated Learning Methods for Partial Differential Equations: A Survey of Sharing and Generalization**
 
-Ping Luo, Jiahuan Wang, Ziqing Wen, Dongsheng Li, and Tao Sun · Author preprint v1 · 2026-12-23
+Ping Luo, Jiahuan Wang, Ziqing Wen, Dongsheng Li, and Tao Sun · Author preprint v2 · 2026-12-25
 
-[Paper page and abstract](https://nudtpingluo.github.io/papers/federated-pde-survey/) · [English PDF](https://nudtpingluo.github.io/files/federated-pde-survey-v1.pdf)
+[Paper page and abstract](https://nudtpingluo.github.io/papers/federated-pde-survey/) · [English PDF](https://nudtpingluo.github.io/files/federated-pde-survey-v2.pdf)
 
 This repository hosts the paper page and PDF linked from both homepages.
 

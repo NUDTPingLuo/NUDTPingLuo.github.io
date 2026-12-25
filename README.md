@@ -8,9 +8,9 @@
 
 **Federated Learning Methods for Partial Differential Equations: A Survey of Sharing and Generalization**
 
-Ping Luo, Jiahuan Wang, Ziqing Wen, Dongsheng Li, and Tao Sun · 作者预印本 v1 · 2026-12-23
+Ping Luo, Jiahuan Wang, Ziqing Wen, Dongsheng Li, and Tao Sun · 作者预印本 v2 · 2026-12-25
 
-[论文页面与摘要](https://nudtpingluo.github.io/papers/federated-pde-survey/) · [英文 PDF](https://nudtpingluo.github.io/files/federated-pde-survey-v1.pdf)
+[论文页面与摘要](https://nudtpingluo.github.io/papers/federated-pde-survey/) · [英文 PDF](https://nudtpingluo.github.io/files/federated-pde-survey-v2.pdf)
 
 预印本的论文页面与 PDF 由本仓库维护，中英文主页共用这两个链接。
 
